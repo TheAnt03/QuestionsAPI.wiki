@@ -57,6 +57,7 @@ public class AgeValidator implements Validator {
 
 and to implement it, I will modify the code from the first tutorial:
 ```java
+QuestionsAPI api = new QuestionsAPI(plugin);
 Validator emailValidator = new EmailValidator();
 Validator ageValidator = new AgeValidator();
 
