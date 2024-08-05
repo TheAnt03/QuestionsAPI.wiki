@@ -62,7 +62,7 @@ Validator emailValidator = new EmailValidator();
 Validator ageValidator = new AgeValidator();
 
 Questionnaire questionnaire =
-        new QuestionnaireBuilder(player.getUniqueId())
+        new QuestionnaireBuilder(player.getUniqueId(), plugin)
                 .ask("What is your name?")
                 .ask("What is your email?", emailValidator)
                 .ask("How old are you?", ageValidator)
