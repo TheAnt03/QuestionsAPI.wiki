@@ -56,7 +56,7 @@ public class AgeValidator implements Validator {
 
 
 and to implement it, I will modify the code from the first tutorial:
-```
+```java
 Validator emailValidator = new EmailValidator();
 Validator ageValidator = new AgeValidator();
 
