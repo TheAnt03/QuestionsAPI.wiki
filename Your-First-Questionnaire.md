@@ -6,7 +6,7 @@ Attached is an example
 ```java
 QuestionsAPI api = new QuestionsAPI(plugin);
 Questionnaire questionnaire =
-        new QuestionnaireBuilder(player.getUniqueId())
+        new QuestionnaireBuilder(player.getUniqueId(), plugin)
                 .ask("What is your name?")
                 .ask("What is your email?")
                 .ask("How old are you?")
