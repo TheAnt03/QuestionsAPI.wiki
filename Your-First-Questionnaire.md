@@ -2,7 +2,7 @@
 Creating your first questionnaire is super easy. You just need to create an instance of the QuestionnaireBuilder, and start asking questions. 
 
 Attached is an example
-`
+```
 QuestionsAPI api = new QuestionsAPI(plugin);
 Questionnaire questionnaire =
                     new QuestionnaireBuilder(player.getUniqueId())
@@ -23,4 +23,4 @@ Questionnaire questionnaire =
                             }).build();
 
             api.beginQuestionnaire(questionnaire);
-`
+```
