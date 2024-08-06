@@ -7,18 +7,18 @@ Attached is an example
 QuestionsAPI api = new QuestionsAPI(plugin);
 Questionnaire questionnaire =
         new QuestionnaireBuilder(player.getUniqueId(), plugin)
-                .ask("What is your name?")
-                .ask("What is your email?")
-                .ask("How old are you?")
+                .ask("name", "What is your name?")
+                .ask("email", "What is your email?")
+                .ask("age", "How old are you?")
                 .onComplete(results -> {
                     String reply = "Thank you for answering our survey!\n";
                     reply += "    Your answers are:\n";
-                    reply += "        Name: " + results.get(0).getAnswer() + "\n";
-                    reply += "        Email: " + results.get(1).getAnswer() + "\n";
-                    reply += "        Age: " + results.get(2).getAnswer();
+                    reply += "        Name: " + results.get("name").getAnswer() + "\n";
+                    reply += "        Email: " + results.get("email").getAnswer() + "\n";
+                    reply += "        Age: " + results.get("age").getAnswer();
                     player.sendMessage(reply);
     
-                    if(Integer.valueOf(results.get(2).getAnswer()) >= 21) {
+                    if(Integer.valueOf(results.get("age").getAnswer()) >= 21) {
                         player.sendMessage("You can drink in the USA!");
                     }
                 }).build();
