@@ -10,6 +10,7 @@ Questionnaire questionnaire =
                 .ask("name", "What is your name?")
                 .ask("email", "What is your email?")
                 .ask("age", "How old are you?")
+                .setTimeout(15, "You took forever to respond, so I am closing this survey") // Optional
                 .onComplete(results -> {
                     String reply = "Thank you for answering our survey!\n";
                     reply += "    Your answers are:\n";
